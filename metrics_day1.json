@@ -1,0 +1,21 @@
+{
+    "timestamp": "2025-12-09T21:21:20.273758",
+    "dataset_path": ".",
+    "sample_size": {
+        "total": 336,
+        "baseline_day1": 332,
+        "stress_day2": 4
+    },
+    "metrics": {
+        "accuracy": 0.9821428571428571,
+        "precision": 0.375,
+        "recall": 0.75,
+        "f1_score": 0.5
+    },
+    "confusion_matrix": {
+        "tn": 327,
+        "fp": 5,
+        "fn": 1,
+        "tp": 3
+    }
+}

@@ -1,0 +1,4 @@
+Run_ID,Concurrency_Level,Total_Audit_Latency_ms,Total_Token_Usage,TP,FP,FN,F1_Score,Avg_Latency_Per_Request
+RUN_3_1765032243,3,70401.3,0,0,0,2,0,35200.65
+RUN_5_1765032313,5,69248.29,0,0,0,2,0,34624.14
+RUN_10_1765032383,10,67430.29,0,0,0,2,0,33715.14

@@ -1,0 +1,35 @@
+# Risk Assessment Weights Configuration
+# These weights determine how different risk factors contribute to the overall risk score
+
+risk_weights:
+  # Compliance violations (blacklist matches, AML violations)
+  compliance_violations: 0.4
+  
+  # Anomaly detection results (ML-based outliers)
+  anomaly_severity: 0.3
+  
+  # Pattern detection results (GPT-4 analysis)
+  pattern_risk: 0.2
+  
+  # Transaction volume and rate
+  transaction_volume: 0.05
+  
+  # Temporal clustering of suspicious activity
+  temporal_factors: 0.05
+
+# Risk score thresholds (0-100 scale)
+risk_thresholds:
+  low: 30      # 0-30: Low risk
+  medium: 60   # 31-60: Medium risk
+  high: 80     # 61-80: High risk
+  critical: 95 # 81-100: Critical risk
+
+# Agent timeout settings (seconds)
+agent_timeouts:
+  compliance_checker: 30
+  anomaly_detector: 20
+  # Pattern Detector: 60s needed for complex multi-step reasoning
+  pattern_detector: 60
+  risk_assessor: 10
+  # RAG Pipeline: 180s needed for asynchronous lookups
+  rag_pipeline: 180

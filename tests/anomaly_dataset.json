@@ -1,0 +1,47 @@
+[
+    {
+        "id": "anom_1",
+        "features": {
+            "value": 10,
+            "gas": 21000,
+            "frequency": 1
+        },
+        "is_anomaly": false
+    },
+    {
+        "id": "anom_2",
+        "features": {
+            "value": 5000000,
+            "gas": 21000,
+            "frequency": 100
+        },
+        "is_anomaly": true
+    },
+    {
+        "id": "anom_3",
+        "features": {
+            "value": 0,
+            "gas": 5000000,
+            "frequency": 1
+        },
+        "is_anomaly": true
+    },
+    {
+        "id": "anom_4",
+        "features": {
+            "value": 100,
+            "gas": 21000,
+            "frequency": 5
+        },
+        "is_anomaly": false
+    },
+    {
+        "id": "anom_5",
+        "features": {
+            "value": 1000,
+            "gas": 100000,
+            "frequency": 50
+        },
+        "is_anomaly": true
+    }
+]

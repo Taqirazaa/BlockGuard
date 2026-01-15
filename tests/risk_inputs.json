@@ -1,0 +1,26 @@
+[
+    {
+        "input": {
+            "from": "0xUser1",
+            "to": "0xDeFiProtocol",
+            "value": 500
+        },
+        "context": "DeFi Interaction"
+    },
+    {
+        "input": {
+            "from": "0xUser2",
+            "to": "0xUnknown",
+            "value": 10
+        },
+        "context": "Unknown Recipient"
+    },
+    {
+        "input": {
+            "from": "0xUser3",
+            "to": "0xExchange",
+            "value": 10000
+        },
+        "context": "Large Exchange Transfer"
+    }
+]

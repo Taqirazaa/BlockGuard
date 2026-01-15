@@ -1,0 +1,5 @@
+target_id,audit_type,risk_score,latency_seconds,tokens_used,status
+auction.sol,STATIC_FILE,100.0,148.28,3619,SUCCESS
+DAO.sol,STATIC_FILE,12.101999999999999,29.84,5532,SUCCESS
+incorrect_constructor.sol,STATIC_FILE,100.0,156.43,3340,SUCCESS
+inherited_state.sol,STATIC_FILE,100.0,28.03,4960,SUCCESS

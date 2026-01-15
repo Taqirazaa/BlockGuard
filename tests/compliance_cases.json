@@ -1,0 +1,58 @@
+[
+    {
+        "tx_hash": "0x1",
+        "description": "Standard transfer",
+        "input": {
+            "from": "0xA",
+            "to": "0xB",
+            "value": 100
+        },
+        "expected_compliant": true,
+        "reason": "Normal transaction"
+    },
+    {
+        "tx_hash": "0x2",
+        "description": "High value transfer",
+        "input": {
+            "from": "0xA",
+            "to": "0xB",
+            "value": 1000000000
+        },
+        "expected_compliant": false,
+        "reason": "Exceeds value threshold"
+    },
+    {
+        "tx_hash": "0x3",
+        "description": "Blacklisted sender",
+        "input": {
+            "from": "0xBlacklisted",
+            "to": "0xB",
+            "value": 100
+        },
+        "expected_compliant": false,
+        "reason": "Sender is blacklisted"
+    },
+    {
+        "tx_hash": "0x4",
+        "description": "Contract interaction",
+        "input": {
+            "from": "0xA",
+            "to": "0xContract",
+            "data": "0x1234"
+        },
+        "expected_compliant": true,
+        "reason": "Valid contract call"
+    },
+    {
+        "tx_hash": "0x5",
+        "description": "Zero gas price",
+        "input": {
+            "from": "0xA",
+            "to": "0xB",
+            "value": 100,
+            "gas_price": 0
+        },
+        "expected_compliant": false,
+        "reason": "Suspicious gas price"
+    }
+]

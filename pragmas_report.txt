@@ -1,0 +1,26 @@
+--- SCANNING SOL PROGMAS ---
+auction.sol: ^0.4.15
+DAO.sol: [NO PRAGMA FOUND]
+incorrect_constructor.sol: ^0.4.15
+inherited_state.sol: [NO PRAGMA FOUND]
+KingOfTheEtherThrone.sol: ^0.4.19
+list_dos.sol: ^0.4.15
+Multiplicator.sol: ^0.4.18
+PrivateBank.sol: ^0.4.19
+RaceCondition.sol: ^0.4.16
+reentrancy.sol: ^0.4.15
+ReentrancyExploit.sol: ^0.4.15
+Rubixi.sol: ^0.4.15
+SpankChain_Payment.sol: ^0.4.23
+theRun.sol: [NO PRAGMA FOUND]
+Unprotected.sol: ^0.4.15
+WalletLibrary.sol: ^0.4.9
+
+--- VERSION SUMMARY ---
+Version ^0.4.15: 7 files
+Version ^0.4.23: 1 files
+Version ^0.4.9: 1 files
+Version ^0.4.19: 2 files
+Version unknown: 3 files
+Version ^0.4.18: 1 files
+Version ^0.4.16: 1 files

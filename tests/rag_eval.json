@@ -1,0 +1,22 @@
+[
+    {
+        "query": "What is a reentrancy attack?",
+        "relevant_docs": ["Reentrancy.sol", "DAO.sol"]
+    },
+    {
+        "query": "How to prevent integer overflow?",
+        "relevant_docs": ["SafeMath.sol", "Token.sol"]
+    },
+    {
+        "query": "Explain the DAO hack.",
+        "relevant_docs": ["DAO.sol"]
+    },
+    {
+        "query": "What is front-running?",
+        "relevant_docs": ["FrontRunning.sol"]
+    },
+    {
+        "query": "Best practices for access control.",
+        "relevant_docs": ["Ownable.sol", "AccessControl.sol"]
+    }
+]

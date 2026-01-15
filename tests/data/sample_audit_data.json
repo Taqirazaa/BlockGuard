@@ -1,0 +1,22 @@
+[
+  {
+    "transaction": { "from": "0xabc1", "to": "0xdef1", "value": 100, "risk_level": "LOW" },
+    "expected": { "compliance": true, "anomaly": false, "risk_score": 10 }
+  },
+  {
+    "transaction": { "from": "0xabc2", "to": "0xdef2", "value": 1000, "risk_level": "HIGH" },
+    "expected": { "compliance": false, "anomaly": true, "risk_score": 90 }
+  },
+  {
+    "transaction": { "from": "0xabc3", "to": "0xdef3", "value": 50, "risk_level": "LOW" },
+    "expected": { "compliance": true, "anomaly": false, "risk_score": 15 }
+  },
+  {
+    "transaction": { "from": "0xabc4", "to": "0xdef4", "value": 5000, "risk_level": "HIGH" },
+    "expected": { "compliance": false, "anomaly": true, "risk_score": 80 }
+  },
+  {
+    "transaction": { "from": "0xabc5", "to": "0xdef5", "value": 250, "risk_level": "MEDIUM" },
+    "expected": { "compliance": true, "anomaly": false, "risk_score": 40 }
+  }
+]
